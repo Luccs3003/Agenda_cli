@@ -12,7 +12,7 @@ Aplicação de linha de comando (CLI) para gerenciamento de uma agenda de contat
 Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/agenda_cli.git
+git clone https://github.com/Luccs3003/Agenda_cli.git
 cd agenda_cli
 ```
 
